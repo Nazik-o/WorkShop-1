@@ -102,7 +102,7 @@ public class FinancialCalculators {
             System.out.println("Present Value: $" + pv);
         }
 
-
+        scanner.close();
     }
 }
 
